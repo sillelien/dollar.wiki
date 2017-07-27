@@ -1,1 +1,1 @@
-[Static Type System](Static Type Systen)
+[Static Type System](Static Type System)
