@@ -11,9 +11,11 @@ Any value can be supplied in the constraint as long as it is a static value.
 # Type intersection
 
 ```dollar
-b=|"red","green"|;
+|"red","green"| b;
 |"red","green",1:20| a  = b; //correct b is a subset of a
 |"red"| a  = b; //error b is not a subset of a
 |1:20| a = 4; // correct 4 is a subset of 1:20
 |1:10,15:20| a = 12; // error 12 is not a subset of |1:10,15:20| 
+|"red","green",1:10| c;
+|"red","green",1:20| a= c; //correct c is a subset of a
 ```
