@@ -1,4 +1,6 @@
-Notes for the design of a static type system, the static type system provides compile time constraints in the forms of sets of static values.
+## Notes for the design of a static type system
+
+The static type system provides compile time constraints in the forms of sets of static values.
 
 Set types (static types) are provided as a set of static values between ||.
 ```
