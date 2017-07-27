@@ -1,0 +1,1 @@
+[Static Type System](static_types)
