@@ -1,9 +1,9 @@
 Notes for the design of a static type system, the static type system provides compile time constraints in the forms of sets of static values.
 
 Set types (static types) are provided as a set of static values between ||.
-
+```
 |"red","green",1:20|
-
+```
 In the above example the value being constrained can be either "red", "green" or in the range 1:20.
 
 Any value can be supplied in the constraint as long as it is a static value.
